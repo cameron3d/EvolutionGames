@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- QUICK EDIT (prototype placeholders)
+      Business name: Evolution Games
+      Phone: (517) 323-8600
+      Email: evolutiongames@gmail.com
+      Address: 932 Elmwood Rd, Lansing, MI 48917
+      Hours: Sun 12–8, Mon 1–8, Tue–Thu 1–10, Fri 1–12, Sat 12–12
+    -->
+
+    <title>Evolution Games | Magic, Pokémon, Yu‑Gi‑Oh!, Warhammer, D&D</title>
+    <meta
+      name="description"
+      content="Evolution Games is a local game store featuring Magic: The Gathering, Pokémon, Yu‑Gi‑Oh!, Warhammer 40K, D&D, board games, miniatures, and supplies."
+    />
+    <meta name="theme-color" content="#040403" />
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+    <meta property="og:title" content="Evolution Games" />
+    <meta
+      property="og:description"
+      content="Magic, Pokémon, Yu‑Gi‑Oh!, Warhammer 40K, D&D, board games, miniatures, and supplies."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="og-card.svg" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Evolution Games" />
+    <meta
+      name="twitter:description"
+      content="Magic, Pokémon, Yu‑Gi‑Oh!, Warhammer 40K, D&D, board games, miniatures, and supplies."
+    />
+    <meta name="twitter:image" content="og-card.svg" />
+
+    <link rel="preload" href="styles.css" as="style" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Store",
+        "name": "Evolution Games",
+        "description": "Local game store featuring Magic: The Gathering, Pokémon, Yu‑Gi‑Oh!, Warhammer 40K, D&D, board games, miniatures, and supplies.",
+        "telephone": "+1-517-323-8600",
+        "email": "evolutiongames@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "932 Elmwood Rd",
+          "addressLocality": "Lansing",
+          "addressRegion": "MI",
+          "postalCode": "48917",
+          "addressCountry": "US"
+        },
+        "openingHoursSpecification": [
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "12:00", "closes": "20:00" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "13:00", "closes": "20:00" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "13:00", "closes": "22:00" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "13:00", "closes": "22:00" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "13:00", "closes": "22:00" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "13:00", "closes": "23:59" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "12:00", "closes": "23:59" }
+        ],
+        "url": "https://cameron3d.github.io/EvolutionGames/"
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-elevate>
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Evolution Games">
+          <img
+            class="brand-logo"
+            src="logo.png"
+            alt="Evolution Games"
+            width="1015"
+            height="439"
+            decoding="async"
+          />
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+            <span class="sr-only">Open menu</span>
+            <span class="nav-toggle-lines" aria-hidden="true"><span></span></span>
+          </button>
+          <div id="nav-menu" class="nav-menu" data-nav-menu>
+            <a href="#events">Events</a>
+            <a href="#shop">Shop</a>
+            <a href="#services">Services</a>
+            <a href="#faq">FAQ</a>
+            <a class="nav-cta" href="#contact">Get in touch</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="top" class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Local game store • TCG • tabletop • minis</p>
+            <h1>Your local hub for cards, tabletop, and miniatures.</h1>
+            <p class="lede">
+              Magic: The Gathering, Pokémon, Yu‑Gi‑Oh!, Warhammer 40K, D&amp;D, board games, and supplies—plus a welcoming
+              place to learn, play, and meet the community.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#events">See this week’s events</a>
+              <a class="button ghost" href="#contact">Ask about inventory</a>
+            </div>
+            <div class="hero-badges" aria-label="Highlights">
+              <div class="badge">
+                <div class="badge-title">TCG • tabletop • minis</div>
+                <div class="badge-sub">Something for every kind of player</div>
+              </div>
+              <div class="badge">
+                <div class="badge-title">New player friendly</div>
+                <div class="badge-sub">Learn-to-play and casual events</div>
+              </div>
+              <div class="badge">
+                <div class="badge-title">Supplies & accessories</div>
+                <div class="badge-sub">Sleeves, binders, dice, paints, more</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-card" aria-label="Store info">
+          <div class="hero-card-top">
+              <div id="open-status" class="pill" data-status>Checking hours…</div>
+              <div class="pill pill-muted">Walk-ins welcome</div>
+            </div>
+
+            <div class="store-info">
+              <div class="store-info-row">
+                <div class="store-label">Hours</div>
+                <div class="store-value">
+                  <div>Sun: 12–8</div>
+                  <div>Mon: 1–8</div>
+                  <div>Tue–Thu: 1–10</div>
+                  <div>Fri: 1–12 • Sat: 12–12</div>
+                </div>
+              </div>
+              <div class="store-info-row">
+                <div class="store-label">Location</div>
+                <div class="store-value">
+                  932 Elmwood Rd<br />
+                  Lansing, MI 48917
+                </div>
+              </div>
+              <div class="store-info-row">
+                <div class="store-label">Contact</div>
+                <div class="store-value">
+                  <a href="tel:+15173238600">(517) 323-8600</a><br />
+                  <a href="mailto:evolutiongames@gmail.com">evolutiongames@gmail.com</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-card-actions">
+              <a
+                class="button primary"
+                href="https://www.google.com/maps?q=932%20Elmwood%20Rd%20Lansing%20MI%2048917"
+                target="_blank"
+                rel="noreferrer noopener"
+              >
+                Get directions
+              </a>
+              <a class="button secondary" href="#contact">Message us</a>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <section id="events" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Events this week</h2>
+            <p class="muted">Weekly events and in-store play.</p>
+          </div>
+
+          <div class="cards grid-3">
+            <article class="card">
+              <div class="card-top">
+                <h3>Friday — Friday Night Magic</h3>
+                <p class="muted">6:30 PM • Entry varies</p>
+              </div>
+              <p>Weekly Magic night with a friendly crowd. Great for casual play or testing your latest deck.</p>
+              <div class="tag-row">
+                <span class="tag">Magic: The Gathering</span>
+                <span class="tag">Weekly</span>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <h3>Saturday — Pokémon League</h3>
+                <p class="muted">12:00 PM • All ages</p>
+              </div>
+              <p>Bring your deck, earn rewards, and learn the ropes. New players welcome—ask staff for help.</p>
+              <div class="tag-row">
+                <span class="tag">Pokémon</span>
+                <span class="tag">New players</span>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <h3>Wednesday — Warhammer Hobby Night</h3>
+                <p class="muted">6:00 PM • Drop-in</p>
+              </div>
+              <p>Paint, build, and meet other hobbyists. Bring a project or start one in-store.</p>
+              <div class="tag-row">
+                <span class="tag">Warhammer 40K</span>
+                <span class="tag">Miniatures</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="banner">
+            <div>
+              <h3>Want reminders?</h3>
+              <p class="muted">Add a newsletter, SMS alerts, or a Discord invite—whatever fits the shop’s vibe.</p>
+            </div>
+            <a class="button secondary" href="#contact">Ask about event updates</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="shop" class="section alt">
+        <div class="container">
+          <div class="section-head">
+            <h2>What you’ll find in-store</h2>
+            <p class="muted">Cards, tabletop, miniatures, and supplies.</p>
+          </div>
+
+          <div class="cards grid-2">
+            <article class="card">
+              <h3>Trading cards & accessories</h3>
+              <p class="muted">Magic, Pokémon, Yu‑Gi‑Oh! plus sleeves, binders, top loaders, deck boxes, and more.</p>
+              <ul class="list">
+                <li>Singles and sealed products (availability varies)</li>
+                <li>Supplies for collecting and deck building</li>
+                <li>Special orders and preorder requests</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Tabletop, miniatures & RPG</h3>
+              <p class="muted">Warhammer 40K, D&amp;D, board games, paints, tools, and hobby supplies.</p>
+              <ul class="list">
+                <li>Board games and party games</li>
+                <li>Miniatures, paints, and terrain essentials</li>
+                <li>RPG books, dice, and accessories</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Services that keep people coming back</h2>
+            <p class="muted">Services and support in-store.</p>
+          </div>
+
+          <div class="cards grid-3">
+            <article class="card">
+              <h3>Buy / sell / trade</h3>
+              <p>
+                Bring your cards in for an estimate and options for cash or store credit (policies vary by product and
+                condition).
+              </p>
+            </article>
+            <article class="card">
+              <h3>Special orders & holds</h3>
+              <p>Request upcoming product, restocks, or a specific item and we’ll let you know what we can do.</p>
+            </article>
+            <article class="card">
+              <h3>Events & table space</h3>
+              <p>Weekly nights for cards, tabletop, and hobby—plus space to play and meet other locals.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>FAQ</h2>
+            <p class="muted">Quick answers to common questions.</p>
+          </div>
+
+          <div class="accordion" data-accordion>
+            <details class="accordion-item">
+              <summary>Do you buy collections?</summary>
+              <div class="accordion-body">
+                Yes—bring your cards in and we’ll take a look. We can offer cash or store credit depending on the items.
+              </div>
+            </details>
+            <details class="accordion-item">
+              <summary>Can I call for singles availability?</summary>
+              <div class="accordion-body">
+                Absolutely. For faster service, have the card name, set, and condition in mind when you call.
+              </div>
+            </details>
+            <details class="accordion-item">
+              <summary>Do I need to pre-register for events?</summary>
+              <div class="accordion-body">
+                Some events have limited seats. Message us to reserve a spot or arrive early to sign up in-store.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section alt">
+        <div class="container">
+          <div class="split">
+            <div>
+              <h2>Contact</h2>
+              <p class="muted">
+                Use this form to send questions about inventory, events, trades, or preorders. You can also call during
+                business hours.
+              </p>
+
+              <div class="contact-cards">
+                <a class="contact-card" href="tel:+15173238600">
+                  <div class="contact-card-title">Call</div>
+                  <div class="contact-card-sub muted">(517) 323-8600</div>
+                </a>
+                <a
+                  class="contact-card"
+                  href="https://www.google.com/maps?q=932%20Elmwood%20Rd%20Lansing%20MI%2048917"
+                  target="_blank"
+                  rel="noreferrer noopener"
+                >
+                  <div class="contact-card-title">Directions</div>
+                  <div class="contact-card-sub muted">932 Elmwood Rd, Lansing</div>
+                </a>
+                <a class="contact-card" href="mailto:evolutiongames@gmail.com">
+                  <div class="contact-card-title">Email</div>
+                  <div class="contact-card-sub muted">evolutiongames@gmail.com</div>
+                </a>
+              </div>
+            </div>
+
+            <form class="form card" id="contact-form" data-contact-email="evolutiongames@gmail.com">
+              <div class="form-row">
+                <label for="name">Name</label>
+                <input id="name" name="name" autocomplete="name" required />
+              </div>
+              <div class="form-row">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required />
+              </div>
+              <div class="form-row">
+                <label for="topic">Topic</label>
+                <select id="topic" name="topic">
+                  <option>Event question</option>
+                  <option>Singles / inventory</option>
+                  <option>Buy / sell / trade</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="form-row">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+              </div>
+              <button class="button primary" type="submit">Send message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>
+          <div class="footer-brand">Evolution Games</div>
+          <div class="muted micro">932 Elmwood Rd, Lansing, MI • (517) 323-8600</div>
+        </div>
+        <div class="footer-links">
+          <a href="#events">Events</a>
+          <a href="#shop">Shop</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="container footer-bottom micro muted">
+        <span>© <span id="year"></span> Evolution Games</span>
+      </div>
+    </footer>
+
+    <button class="theme-toggle theme-fab" type="button" aria-label="Switch to light mode">
+      <span class="theme-toggle-icon" aria-hidden="true"></span>
+      <span class="theme-toggle-text" data-theme-label>Theme</span>
+    </button>
+  </body>
+</html>
